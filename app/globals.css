@@ -1,0 +1,203 @@
+:root {
+  color-scheme: light dark;
+  background-color: #0f1115;
+  color: #f4f6fb;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, rgba(52, 83, 255, 0.2), rgba(15, 17, 21, 1) 55%);
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 3vw, 3.5rem);
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(244, 246, 251, 0.8);
+}
+
+.badge {
+  align-self: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 246, 251, 0.2);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(244, 246, 251, 0.7);
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(22, 25, 32, 0.8);
+  border: 1px solid rgba(244, 246, 251, 0.08);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  backdrop-filter: blur(12px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.card-header span {
+  font-size: 0.95rem;
+  color: rgba(244, 246, 251, 0.6);
+}
+
+.focus {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(244, 246, 251, 0.65);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgba(244, 246, 251, 0.9);
+}
+
+.tips {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid rgba(244, 246, 251, 0.08);
+  font-size: 0.85rem;
+  color: rgba(244, 246, 251, 0.7);
+}
+
+.tips p {
+  margin: 4px 0;
+}
+
+.consistency {
+  background: rgba(17, 21, 29, 0.85);
+  border: 1px solid rgba(244, 246, 251, 0.1);
+  border-radius: 18px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.consistency h2,
+.execution h2 {
+  margin: 0;
+}
+
+.toggle-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.toggle {
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 246, 251, 0.18);
+  background: transparent;
+  color: rgba(244, 246, 251, 0.7);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toggle:hover {
+  border-color: rgba(101, 123, 255, 0.8);
+  color: #ffffff;
+}
+
+.toggle.active {
+  background: linear-gradient(135deg, rgba(101, 123, 255, 0.9), rgba(147, 84, 255, 0.9));
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 12px 24px rgba(101, 123, 255, 0.35);
+}
+
+.guidance {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: rgba(244, 246, 251, 0.8);
+  text-align: left;
+}
+
+.execution {
+  background: rgba(20, 25, 34, 0.8);
+  border: 1px solid rgba(244, 246, 251, 0.1);
+  border-radius: 18px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.execution ol {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgba(244, 246, 251, 0.85);
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 32px 16px 56px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .consistency,
+  .execution {
+    padding: 24px;
+  }
+}
